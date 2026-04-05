@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AnklesDenied | Gamer Hub</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #020617;
+        color: white;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 3rem;
+        text-shadow: 0 0 15px #ff0050, 0 0 25px #06b6d4;
+        animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+        from { text-shadow: 0 0 10px #ff0050; }
+        to { text-shadow: 0 0 25px #06b6d4; }
+    }
+
+    .card {
+        background: #0f172a;
+        border-radius: 15px;
+        padding: 20px;
+        margin: 20px auto;
+        max-width: 600px;
+        box-shadow: 0 0 15px #ff005055;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0 25px #06b6d4;
+    }
+
+    .counter {
+        font-size: 2.8rem;
+        margin: 10px 0;
+        text-shadow: 0 0 15px #06b6d4;
+    }
+
+    .btn {
+        display: inline-block;
+        margin: 15px;
+        padding: 14px 30px;
+        border-radius: 25px;
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        background: black;
+        box-shadow: 0 0 15px #ff0050;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        transform: scale(1.1);
+        box-shadow: 0 0 25px #ff0050, 0 0 35px #06b6d4;
+    }
+
+    .tiktok-container {
+        display: flex;
+        justify-content: center;
+    }
+
+    iframe {
+        border-radius: 10px;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>🎮 AnklesDenied</h1>
+<p>Lockdown Defender • No Easy Buckets 🚫</p>
+
+<div class="card">
+    <h2>📊 TikTok Followers</h2>
+    <div id="tiktokCount" class="counter">0</div>
+</div>
+
+<div class="card">
+    <h2>📱 Follow Me</h2>
+    <a href="https://www.tiktok.com/@anklesdenied" target="_blank" class="btn">
+        Visit TikTok 🔥
+    </a>
+</div>
+
+<div class="card">
+    <h2>🎥 Featured Clip</h2>
+
+    <div class="tiktok-container">
+        <blockquote class="tiktok-embed" 
+        cite="https://www.tiktok.com/@anklesdenied/video/7340852565631184171" 
+        data-video-id="7340852565631184171" 
+        style="max-width: 325px;min-width: 325px;">
+        </blockquote>
+    </div>
+
+</div>
+
+<div class="card">
+    <h2>🎮 Content</h2>
+    <p>
+        • Lockdown defense clips 🛑<br>
+        • No ankle breakers allowed 🚫<br>
+        • 2K highlights & edits 🎬
+    </p>
+</div>
+
+<script async src="https://www.tiktok.com/embed.js"></script>
+
+<script>
+    function animateCounter(id, target) {
+        let count = 0;
+        let speed = target / 100;
+
+        let update = setInterval(() => {
+            count += speed;
+            if (count >= target) {
+                count = target;
+                clearInterval(update);
+            }
+            document.getElementById(id).innerText = Math.floor(count).toLocaleString();
+        }, 20);
+    }
+
+    animateCounter("tiktokCount", 6191);
+</script>
+
+</body>
+</html>
